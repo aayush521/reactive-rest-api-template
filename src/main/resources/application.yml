@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: reactive-rest-api-template
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/reactive_template}
+
+app:
+  jwt:
+    # NOTE: replace this with a 256-bit secret stored in your secret manager.
+    secret: ${APP_JWT_SECRET:change-me-in-production-please-32-chars-min}
+    expiry-minutes: 60
+    issuer: reactive-rest-api-template
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
