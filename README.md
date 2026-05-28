@@ -19,6 +19,7 @@
 - 📦 **MongoDB reactive driver** — non-blocking persistence via Spring Data Reactive.
 - ✅ **Bean Validation** on request bodies with structured 400 responses.
 - 🧯 **Centralized error handling** via `@RestControllerAdvice` returning RFC-7807 problem-details.
+- 📖 **OpenAPI / Swagger UI** at `/swagger-ui.html` — try endpoints directly from the browser.
 - 🩺 **Actuator endpoints** — `/actuator/health`, `/actuator/info`, `/actuator/metrics`.
 - 🐳 **Docker Compose** for local MongoDB.
 - 🤖 **GitHub Actions CI** running build + tests on every push.
@@ -118,6 +119,8 @@ docs/                # Design notes
 | `GET` | `/api/widgets/{id}` | Bearer | Fetch one widget |
 | `POST` | `/api/widgets` | Bearer | Create a widget (validated body) |
 | `DELETE` | `/api/widgets/{id}` | Bearer | Delete a widget |
+| `GET` | `/swagger-ui.html` | none | Interactive API docs (OpenAPI 3) |
+| `GET` | `/v3/api-docs` | none | Raw OpenAPI JSON spec |
 | `GET` | `/actuator/health` | none | Liveness/readiness |
 
 ---
